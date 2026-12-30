@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+
+{% block konten %}
+    <h1>{{ web_title }}</h1>
+    <p class="redup">Selamat datang. Silakan cek usia Anda berdasarkan tahun lahir.</p>
+    <a class="tombol" href="{{ url_for('cek_usia') }}">Cek Usia</a>
+{% endblock %}

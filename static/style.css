@@ -1,0 +1,109 @@
+/* Tema: minimalis, soft, aesthetic */
+:root {
+    --latar: #f7f3ef;
+    --kartu: #fffdfb;
+    --teks: #4a4453;
+    --redup: #8b8494;
+    --aksen: #7d6a9c;
+    --aksen-muda: #ece6f4;
+    --garis: #ebe4dd;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 24px 16px;
+    font-family: "Poppins", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.7;
+    color: var(--teks);
+    background: linear-gradient(135deg, #f7f3ef 0%, #f1ecf7 50%, #fbeeee 100%);
+    background-attachment: fixed;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 6px;
+    background: var(--kartu);
+    border: 1px solid var(--garis);
+    border-radius: 999px;
+}
+
+nav a {
+    padding: 6px 18px;
+    border-radius: 999px;
+    color: var(--redup);
+    text-decoration: none;
+    font-size: .92rem;
+    transition: .2s;
+}
+
+nav a:hover, nav a.aktif { background: var(--aksen-muda); color: var(--aksen); }
+
+.kartu {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 32px;
+    text-align: center;
+    background: var(--kartu);
+    border: 1px solid var(--garis);
+    border-radius: 24px;
+    box-shadow: 0 18px 40px rgba(125, 106, 156, .10);
+    animation: muncul .5s ease;
+}
+
+h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: 12px; }
+p { margin-bottom: 16px; }
+.redup { color: var(--redup); }
+.doa { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--garis); color: var(--aksen); font-style: italic; }
+
+form { display: flex; flex-direction: column; gap: 12px; margin: 20px 0; }
+label { font-size: .9rem; color: var(--redup); }
+
+input {
+    width: 100%;
+    padding: 12px 16px;
+    font: inherit;
+    text-align: center;
+    color: var(--teks);
+    background: var(--latar);
+    border: 1px solid var(--garis);
+    border-radius: 14px;
+    outline: none;
+}
+
+input:focus { border-color: var(--aksen); box-shadow: 0 0 0 3px var(--aksen-muda); }
+
+.tombol {
+    display: inline-block;
+    padding: 12px 28px;
+    font: inherit;
+    color: #fff;
+    text-decoration: none;
+    background: var(--aksen);
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.tombol:hover { background: #6b598a; transform: translateY(-2px); }
+
+.pesan { padding: 14px; background: var(--aksen-muda); border-radius: 14px; }
+.pesan.salah { background: #fbe9e9; color: #9c4a55; }
+
+.kembali { display: inline-block; font-size: .9rem; color: var(--redup); text-decoration: none; }
+.kembali:hover { color: var(--aksen); }
+
+@keyframes muncul {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
